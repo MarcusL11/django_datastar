@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "django-datastar"
-version = "0.2.0"
+version = "0.2.1"
 description = "Request metadata, CSRF bridge, and staff-only signal diagnostics for Django and Datastar"
 readme = "README.md"
 license = "MIT"
@@ -17,6 +17,7 @@ classifiers = [
   "Framework :: Django",
   "Framework :: Django :: 5.2",
   "Framework :: Django :: 6.0",
+  "Framework :: Django :: 6.1",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3 :: Only",
   "Programming Language :: Python :: 3.12",
@@ -25,7 +26,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "Django>=5.2,<6.1",
+  "Django>=5.2,<6.2",
 ]
 
 [project.urls]

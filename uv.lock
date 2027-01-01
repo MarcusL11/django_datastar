@@ -8,7 +8,7 @@ resolution-markers = [
 
 [options]
 exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
-exclude-newer-span = "P7D"
+exclude-newer-span = "P1D"
 
 [[package]]
 name = "accessible-pygments"
@@ -386,7 +386,7 @@ wheels = [
 
 [[package]]
 name = "django-datastar"
-version = "0.2.0"
+version = "0.2.1"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
@@ -419,7 +419,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "django", specifier = ">=5.2,<6.1" },
+    { name = "django", specifier = ">=5.2,<6.2" },
     { name = "django-stubs", marker = "extra == 'tests'", specifier = ">=5.2" },
     { name = "furo", marker = "extra == 'docs'", specifier = ">=2024.8.6" },
     { name = "mypy", marker = "extra == 'tests'", specifier = ">=1.15" },

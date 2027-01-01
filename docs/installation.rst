@@ -7,8 +7,8 @@ Requirements
 ``django-datastar`` requires:
 
 * Python 3.12 or newer. Python 3.12, 3.13, and 3.14 are tested.
-* Django 5.2 or 6.0. The installed dependency constraint is
-  ``Django>=5.2,<6.1``.
+* Django 5.2, 6.0, or 6.1. The installed dependency constraint is
+  ``Django>=5.2,<6.2``.
 
 A consuming application supplies its own `Datastar
 <https://data-star.dev/>`_ JavaScript bundle. ``django-datastar`` does not

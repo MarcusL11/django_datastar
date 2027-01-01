@@ -12,18 +12,22 @@ The initial compatibility target is:
    * - Python
      - Django 5.2
      - Django 6.0
+     - Django 6.1
    * - 3.12
+     - tested
      - tested
      - tested
    * - 3.13
      - tested
      - tested
+     - tested
    * - 3.14
      - tested
      - tested
+     - tested
 
-All six combinations pass locally and in CI against the built wheel. The
-runtime dependency is ``Django>=5.2,<6.1``. Node 20 and 22 test the JavaScript
+All nine combinations pass locally and in CI against the built wheel. The
+runtime dependency is ``Django>=5.2,<6.2``. Node 20 and 22 test the JavaScript
 extracted from the wheel in CI; consuming Django projects do not need Node.
 
 Datastar and global fetch
